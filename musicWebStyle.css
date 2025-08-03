@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    font-family: 'poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#hero-section,
+#music,
+#video,
+#gift {
+  scroll-margin-top: 80px; /* adjust if your header height changes */
+}
+
+.nav-bar{
+    width: 100%;
+    height: 70px;
+    background-color: #290089;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 100px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: 600;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-content{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    font-size: 18px;
+}
+
+.nav-bar .nav-content li{
+    border-bottom: 2px solid transparent;
+    transition: 0.4s ease-in-out;
+}
+
+.nav-bar .nav-content li:hover{
+    border-bottom: 2px solid white;
+    transition: 0.4s ease-in-out;
+}
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-image: url(hero_image\ \(1\).png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.hero-content{
+    width: 50%;
+    text-align: center;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero-content #hero-text{
+    font-size: 25px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    margin-bottom: 30px;
+    letter-spacing: 0.8px;
+    line-height: 1.5;
+}
+
+.music-section {
+  background-color: #281154;
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.music-content {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+.music-content h2{
+    font-size: 35px;
+}
+
+.music-content h3{
+    font-size: 25px;
+}
+
+.music-content h4{
+    font-size: 18px;
+    line-height: 1.4;
+    letter-spacing: 0.4px;
+}
+
+.music-content .trial-btn{
+    padding: 20px;
+    font-size: 18px;
+    background-color: #dc0000;
+    border: none;
+    color: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.ipad-iphone-img{
+    margin-top: -400px;
+    position: relative;
+    top: 420px;
+}
+
+.about-music-section{
+    max-width: 1100px;
+    margin: auto;
+    padding-top: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-music-section h3{
+    font-size: 23px;
+    margin-bottom: 20px;
+}
+
+.about-music-section p {
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.6;
+    letter-spacing: 0.5px;
+    color: rgb(85, 83, 83);
+}
+
+.read-more-btn{
+    margin: 60px;
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #290089;
+    border: none;
+    color: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    margin-top: 20px;
+}
+
+ .video-section {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  overflow: hidden;
+}
+
+.video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.2);
+  z-index: -1;
+}
+
+.video-container{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.video-content {
+    position: relative;
+    z-index: 1;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+.video-content h3 {
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+.video-content p {
+    font-size: 18px;
+    line-height: 1.2;
+    letter-spacing: 0.3px;
+}
+
+.gift-section{
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.gift-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gift-content{
+    padding-left: 40px;
+    text-align: left;
+}
+
+.gift-content h3{
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.gift-content p{
+    font-size: 17px;
+    line-height: 1.8;
+    letter-spacing: 0.3px;
+    margin-bottom: 20px;
+}
+
+.gift-content .redeem-btn{
+    margin-top: 20px;
+    padding: 15px 25px;
+    font-size: 18px;
+    background-color: #290089;
+    border: none;
+    color: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.footer-upper{
+    background-color: #24075a;
+    color: white;
+    padding: 40px 20px;
+    /* text-align: center; */
+}
+
+.footer-container{
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+.footer-content h3{
+    font-size: 20px;
+}
+.footer-content ul{
+    margin-top: 20px;
+    list-style: none;
+    font-size: 13px;
+    line-height: 1.5;
+    letter-spacing: 0.3px;
+}
+
+.footer-bottom{
+    /* display: flex;
+    justify-content: center; */
+    text-align: center;
+    padding: 1rem;
+    background-color: #290089;
+    color: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+#hero-section,
+#music,
+#video,
+#gift {
+  scroll-margin-top: 100px; /* adjust if your header height changes */
+}
